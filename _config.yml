@@ -22,7 +22,7 @@ tagline: Words as a View
 location: Seoul
 date: true
 baseurl: "" # the subpath of your site, e.g. /blog
-url: "wordsview.pinedance.click" # the base hostname & protocol for your site, e.g. http://example.com
+url: "https://wordsview.pinedance.click" # the base hostname & protocol for your site, e.g. http://example.com
 author: pinedance
 # google_analytics: UA-101394056-1
 
@@ -34,7 +34,7 @@ author: pinedance
 
 logo: /assets/logo.png
 
-lang: kr
+lang: ko
 
 # Layout configuration
 articles_columns: 2  # Number of columns for article layout (1-4, default: 2)
